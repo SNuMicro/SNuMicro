@@ -1,4 +1,4 @@
-<h1 align="center">Hi <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">, I'm Sithum Sanjaya (Sithu)</h1>
+<h1 align="center">Hi <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">, We are SNu Microsystems (Sithu)</h1>
 
 <h3 align="center">A passionate software developer who loves building clean, functional, and practical solutions across multiple stacks. I enjoy working with .NET, embedded systems, modern web technologies, and real-world problem-solving projects. Always learning, always building.</h3>
 
